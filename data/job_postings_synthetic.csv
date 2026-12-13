@@ -1,0 +1,31 @@
+job_id,data_source,title,industry,city,years_experience,required,preferred,main_duty
+J01,synthetic,Supply Chain Analyst,FMCG,Gurugram,0-2,"Excel (pivots, lookups); demand forecasting; reporting",SQL; SAP,Track forecast accuracy weekly
+J02,synthetic,Demand Planning Analyst,Consumer electronics,Bengaluru,1-2,Excel; time-series forecasting; S&OP exposure,Python; SAP IBP,Build monthly SKU forecasts
+J03,synthetic,Inventory Analyst,E-commerce,Noida,0-1,Excel; ABC analysis; safety stock,SQL; Power BI,Flag stockout and excess risk
+J04,synthetic,Procurement Analyst,Automotive,Pune,1-3,Spend analysis; vendor comparison; Excel,SAP MM; negotiation,Analyse spend and supplier quotes
+J05,synthetic,Logistics Analyst,3PL,Mumbai,0-2,Excel; freight cost analysis; OTIF,TMS; Power BI,Report carrier performance
+J06,synthetic,MIS Executive - Supply Chain,Retail,Delhi,0-1,Advanced Excel; data accuracy,VBA; SQL,Publish daily stock and sales MIS
+J07,synthetic,Supply Planning Analyst,Pharma,Hyderabad,1-2,MRP concepts; Excel; SAP,APO/IBP; GMP awareness,Maintain material supply plans
+J08,synthetic,SCM Graduate Trainee,Manufacturing,Chennai,0,Engineering or SCM degree; Excel; communication,Lean; internship,Rotate through planning and stores
+J09,synthetic,Order Management Analyst,Industrial goods,Bengaluru,0-2,Order processing; ERP; communication,Oracle; Excel,Resolve order holds and delays
+J10,synthetic,Warehouse Analyst,Grocery delivery,Gurugram,0-2,Excel; inventory accuracy; cycle counting,WMS; SQL,Investigate inventory variances
+J11,synthetic,Supply Chain Data Analyst,SaaS,Remote,1-3,SQL; Power BI or Tableau; Excel,Python; supply chain knowledge,Build dashboards
+J12,synthetic,Transportation Analyst,Cement,Ahmedabad,1-2,Route and cost analysis; Excel,SAP; optimisation,Reduce cost per tonne-km
+J13,synthetic,Procurement Trainee,Construction,Jaipur,0,Excel; documentation; follow-up,ERP; commerce degree,Raise purchase orders
+J14,synthetic,Replenishment Analyst,Fashion retail,Mumbai,0-2,Excel; sell-through; reorder points,SQL,Plan store replenishment
+J15,synthetic,Planning Analyst,Beverages,Kolkata,1-3,Forecasting; capacity planning; Excel,SAP; Power BI,Balance demand and plant capacity
+J16,synthetic,Vendor Management Analyst,Telecom,Noida,1-2,Supplier scorecards; SLA tracking; Excel,Six Sigma,Review vendor performance
+J17,synthetic,Export Documentation Analyst,Textiles,Surat,0-2,Incoterms; export documents; Excel,ERP,Coordinate shipments and customs papers
+J18,synthetic,Cold Chain Analyst,Dairy,Anand,0-2,Excel; logistics; temperature compliance,Power BI,Track excursions and wastage
+J19,synthetic,Supply Chain Analyst,Semiconductor,Bengaluru,2-3,SQL; Excel; lead-time analysis,Python; Tableau,Analyse supplier lead times
+J20,synthetic,S&OP Coordinator,Personal care,Gurugram,1-3,S&OP; Excel; stakeholder management,SAP IBP,Prepare S&OP review packs
+J21,synthetic,Fulfilment Analyst,Marketplace,Delhi,0-1,Excel; SLA monitoring; root cause analysis,SQL,Reduce late dispatches
+J22,synthetic,Sourcing Analyst,Chemicals,Vadodara,1-2,Market research; RFQs; Excel,SAP Ariba,Support sourcing events
+J23,synthetic,Production Planning Analyst,Auto components,Pune,0-2,MRP; BOM; Excel,SAP PP,Prepare weekly production plans
+J24,synthetic,Network Analyst,Courier,Mumbai,1-3,Network analysis; Excel; SQL,Python; optimisation,Model hub and lane changes
+J25,synthetic,Returns Analyst,Online fashion,Bengaluru,0-2,Excel; reverse logistics; root cause analysis,SQL; Power BI,Analyse return reasons
+J26,synthetic,Master Data Analyst,FMCG,Hyderabad,0-2,Data accuracy; ERP; Excel,SAP MDG,Maintain item and vendor records
+J27,synthetic,Control Tower Analyst,3PL,Gurugram,0-1,Shipment tracking; Excel; communication,TMS; shift work,Escalate delayed shipments
+J28,synthetic,Spare Parts Planner,Aviation,Delhi,1-3,Inventory planning; Excel; forecasting,SAP; engineering degree,Forecast intermittent demand
+J29,synthetic,Sustainability Supply Analyst,Packaging,Pune,1-2,Data analysis; supplier data; Excel,Carbon accounting; Power BI,Collect supplier emissions data
+J30,synthetic,Supply Chain Intern-to-Analyst,Agritech,Indore,0,Excel; willingness to do field visits,SQL; Python,Track procurement and mandi data
