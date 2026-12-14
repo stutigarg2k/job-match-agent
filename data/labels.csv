@@ -1,30 +1,30 @@
 resume_id,job_id,requirement,label,evidence_quote,evidence_type
 R01,J01,"Excel (pivots, lookups)", met, "Excel", skills_list
 R01,J01,demand forecasting, met, "forecasting", work
-R01,J01,reporting,partly,"dashboard", work
+R01,J01,reporting,met,"dashboard", work
 R02,J04,Spend analysis,unmet,"",none
 R02,J04,vendor comparison,unmet,"",none
-R02,J04,Excel,met,"Excel", skills_list
+R02,J04,Excel,partly,"Excel", skills_list
 R03,J04,Spend analysis,met,"spend summary", work
 R03,J04,vendor comparison,met,"vendor comparison", work
-R03,J04,Excel,met,"Excel", skills_list
+R03,J04,Excel,partly,"Excel", skills_list
 R04,J06,Advanced Excel, met, "Excel", skills_list
 R04,J06,data accuracy, unmet, "", none
 R05,J11,SQL,met,"SQL", skills_list
-R05,J11,Power BI or Tableau,met,"Power BI or Tableau", skills_list
+R05,J11,Power BI or Tableau,partly,"Power BI or Tableau", skills_list
 R05,J11,Excel,unmet, "", none
-R06,J10,Excel,met,"Excel", skills_list
+R06,J10,Excel,partly,"Excel", skills_list
 R06,J10,inventory accuracy,met,"inventory accuracy", work
 R06,J10,cycle counting,met,"cycle counting", work
 R07,J08,Engineering or SCM degree,unmet, "", none
 R07,J08,Excel,unmet, "", none
 R07,J08,communication,partly,"organisation, communication, management", work
-R08,J23,MRP,party,"production planning", work
+R08,J23,MRP,partly,"production planning", work
 R08,J23,BOM,partly,"production planning", work
-R08,J23,Excel,met,"Excel", skills_list
+R08,J23,Excel,partly,"Excel", skills_list
 R09,J20,S&OP,met,"S&OP", work
 R09,J20,Excel,unmet, "", none
 R09,J20,stakeholder management,unmet, "", none
 R10,J25,Excel,met,"Excel", skills_list
-R10,J25,reverse logistics,unmet, "", none
+R10,J25,reverse logistics,partly, "worked with delayed orders", none
 R10,J25,root cause analysis,met,"analysis of returns", work
