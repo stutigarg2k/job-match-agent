@@ -32,6 +32,13 @@ streamlit run app.py
 A single-call baseline (`baseline.py`) was compared with my own labels on 10 synthetic resume and job pairs (30 requirements): 24/30
 This is a development result: the prompt and labels were adjusted on these same pairs. The agent has not been scored yet.
 
+## Tracing with LangSmith
+I used LangSmith locally to see which tool the model chose at each step and why a quote was rejected.
+
+![LangSmith trace of one resume check](images/langsmith-trace.png)
+
+Tracing is switched off in the deployed demo, so resumes entered there are not sent to LangSmith.
+
 ## Limitations
 - A quote can be real but still not justify the label.
 - Scanned PDFs have no readable text.
